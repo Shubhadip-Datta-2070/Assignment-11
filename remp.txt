@@ -1,0 +1,65 @@
+develop a analytical dashboard for an order management system 
+show widgets for  the following 
+revenue
+sales
+orders 
+customers 
+recent orders 
+display graphically 
+revenue/sales trend -> line chart 
+order status -> pie chart 
+include colored status indicitors for orders present in following status 
+completed
+processing 
+pending
+cancelled
+users should be able to filter based on 
+date Range/category/status:
+use libraries
+recharts
+material UI
+
+class Node {
+    int data;
+    Node prev;
+    Node next;
+
+    Node(int data) {
+        this.data = data;
+        this.prev = null;
+        this.next = null;
+    }
+}
+class DoublyLinkedList {
+    Node head;
+    Node tail;
+
+    void insertAtBeginning(int data) {
+        Node newNode = new Node(data);
+
+        if(head == null){
+            head = tail = newNode;
+        }
+        else {
+            newNode.next = head; | tail.next = newNode;
+            head.prev = newNode; | newNode.prev = tail;
+            head = newNode;      | tail = newNode;
+        }
+    }
+
+    void deleteAtBeginning(int data) {
+
+        if(head == null){
+            system.out.println("list is empty");
+            return;
+        }
+
+        if(head == tail){
+            head = tail = newNode;
+        }
+        else {
+            head = head.next; | tail.next = newNode;
+            head.prev = null; | newNode.prev = tail;
+        }
+    }
+}
